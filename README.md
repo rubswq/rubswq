@@ -1,4 +1,3 @@
-# 👨‍💻 Software Developer
 
 ### `Full-Stack Development` · `E-Commerce Solutions` · `Digital Technologies`
 
