@@ -1,30 +1,26 @@
-# 👋 Hey, I'm Erdem Alkan
+# 👨‍💻 Software Developer
 
-### `Software Developer` · `Full-Stack Web Development` · `E-Commerce Solutions`
+### `Full-Stack Development` · `E-Commerce Solutions` · `Digital Technologies`
 
-Building digital experiences, scalable web applications, and custom business solutions.
+Building modern digital experiences through code, creativity, and technology.
 
-I'm a software developer with approximately **5 years of hands-on experience** in web development, including 2 years of self-driven amateur learning and 3 years of more structured development experience.
-
-My focus is on building modern web applications, custom management systems, e-commerce infrastructures, and backend solutions that solve real-world problems.
-
-I also combine technical development with digital marketing knowledge to create solutions that go beyond just writing code.
+Focused on developing web applications, scalable management systems, custom e-commerce infrastructures, and backend solutions. Combining software engineering with digital strategy to transform ideas into functional products.
 
 ---
 
-## ⚡ What I Do
+## ⚡ Core Expertise
 
-- **Web Development** — Responsive websites, web applications, and custom interfaces.
-- **Backend Engineering** — Server-side systems, APIs, database architecture, and automation.
-- **E-Commerce Development** — Online stores, payment integrations, and custom store management systems.
+- **Web Development** — Modern, responsive websites and web applications.
+- **Backend Development** — APIs, database systems, server-side architecture, and automation.
+- **E-Commerce Solutions** — Custom online stores, integrations, and business management systems.
 - **Digital Marketing** — Social media strategy, content planning, and performance optimization.
-- **Business Automation** — Custom tools and integrations designed to simplify business operations.
+- **Business Automation** — Custom tools and integrations that simplify digital operations.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
-**Frontend Development**
+**Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -34,7 +30,6 @@ I also combine technical development with digital marketing knowledge to create 
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 
 **Programming & Automation**
@@ -49,10 +44,10 @@ I also combine technical development with digital marketing knowledge to create 
 
 ---
 
-## 📈 Expertise & Proficiency
+## 📊 Technical Proficiency
 
-| Area | Proficiency |
-|---|---:|
+| Skill | Level |
+|:---|:---:|
 | HTML / CSS / JavaScript | 90% |
 | E-Commerce Development | 85% |
 | Digital Marketing | 80% |
@@ -61,46 +56,49 @@ I also combine technical development with digital marketing knowledge to create 
 
 ---
 
-## 🛒 E-Commerce & Digital Solutions
+## 🛒 E-Commerce & Development
 
-I work on building and improving e-commerce infrastructures, with a focus on functionality, performance, and user experience.
+Experienced in building, customizing, and maintaining digital commerce infrastructures.
 
-- Custom WooCommerce development and customization
-- E-commerce system architecture and optimization
-- Payment gateway and third-party API integrations
-- Custom backend and store management panels
-- Product, order, and inventory management solutions
-- SEO and conversion-focused improvements
-- Hosting, server configuration, and website maintenance
+- Custom WooCommerce development
+- E-commerce architecture and optimization
+- Payment gateway and API integrations
+- Backend management systems
+- Product, order, and inventory management
+- SEO and performance optimization
+- Hosting and server management
 
 ---
 
-## 📊 Beyond Development
+## 📈 Digital Strategy
 
-Technology is more than code. I also have hands-on experience with digital growth and online business operations.
+Combining technical development with digital growth strategies.
 
-- Social media management (Instagram, TikTok & YouTube)
-- Content strategy and publishing
-- Digital campaign planning
-- Performance analytics and optimization
+- Social media management
+- Content strategy and planning
+- Digital campaign management
+- Analytics and performance tracking
+- Conversion optimization
 - E-commerce growth strategies
 
 ---
 
-## 🤝 Let's Connect
+## 🎯 Current Focus
 
-I'm always interested in interesting projects, new technologies, collaborations, and opportunities to build something meaningful.
-
-📸 **Instagram:** [@Erdem.Wr](https://www.instagram.com/erdem.rw/)
-
-💬 **WhatsApp:** [Get in Touch](https://wa.me/905353767784)
-
-🌐 **Portfolio:** [erdemalkan.me](https://erdemalkan.me)
+- Building scalable web applications
+- Developing custom backend infrastructures
+- Exploring AI-powered development tools
+- Improving application security and performance
+- Creating innovative digital products
 
 ---
 
 <p align="center">
-  <i>"Turning ideas into functional digital experiences."</i>
+  <b>Code. Build. Optimize. Innovate.</b>
+</p>
+
+<p align="center">
+  <i>Turning complex ideas into practical digital solutions.</i>
 </p>
 
 <p align="center">
